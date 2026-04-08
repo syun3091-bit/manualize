@@ -1,0 +1,30 @@
+# env files
+.env
+.env.local
+.env*.local
+
+# Node
+manual-web/node_modules
+manual-web/.next
+manual-web/out
+manual-web/build
+
+# Next.js generated data
+manual-web/public/manuals/
+manual-web/public/cache/
+manual-web/public/extracted/
+manual-web/public/diagrams/
+manual-web/data/
+
+# Python
+manual-pipeline/__pycache__/
+manual-pipeline/*.pyc
+manual-pipeline/.venv/
+manual-pipeline/output_*.json
+manual-pipeline/test_out*.json
+manual-pipeline/test_stderr*.txt
+
+# misc
+.DS_Store
+*.tsbuildinfo
+manual-web/next-env.d.ts

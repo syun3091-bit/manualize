@@ -1,0 +1,9 @@
+[build]
+buildCommand = "pip install -r manual-pipeline/requirements.txt && cd manual-web && npm ci && npm run build"
+
+[deploy]
+startCommand = "cd manual-web && node_modules/.bin/next start -p ${PORT:-3000}"
+healthcheckPath = "/"
+healthcheckTimeout = 300
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
