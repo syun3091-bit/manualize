@@ -4,6 +4,9 @@ import "./globals.css"
 export const metadata: Metadata = {
   title: "Manualize — 説明書を3分で理解する",
   description: "難しい説明書を、誰でもわかるステップガイドに変換します。",
+    verification: {
+          google: "rlleWX-swaPRhvEF3PEIXNiXD2EqfYUsj9FsSPhFwks",
+    },
 }
 
 export const viewport: Viewport = {
